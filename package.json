@@ -1,0 +1,33 @@
+{
+  "name": "nextchat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WhatsApp-style realtime chat platform built as a Turborepo monorepo",
+  "author": "Nesar Ahmed",
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bash scripts/with-node22.sh turbo dev",
+    "build": "bash scripts/with-node22.sh turbo build",
+    "start": "bash scripts/with-node22.sh turbo start",
+    "test": "bash scripts/with-node22.sh turbo test",
+    "typecheck": "bash scripts/with-node22.sh turbo typecheck",
+    "db:migrate": "bash scripts/with-node22.sh npm run db:migrate --workspace @nextchat/api",
+    "db:seed": "bash scripts/with-node22.sh npm run db:seed --workspace @nextchat/api",
+    "db:rebuild": "bash scripts/with-node22.sh --skip-sqlite npm run db:rebuild --workspace @nextchat/api",
+    "format": "prettier --write .",
+    "clean": "turbo clean"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "turbo": "^2.11.13",
+    "typescript": "^5.9.2"
+  },
+  "packageManager": "npm@11.21.3",
+  "engines": {
+    "node": "22.x"
+  }
+}
