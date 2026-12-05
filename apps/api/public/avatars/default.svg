@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Default avatar</title>
+  <defs>
+    <linearGradient id="g" x1="32" y1="24" x2="224" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34d399" />
+      <stop offset="1" stop-color="#0ea5e9" />
+    </linearGradient>
+    <clipPath id="c">
+      <circle cx="128" cy="128" r="128" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="256" height="256" fill="url(#g)" />
+    <circle cx="128" cy="102" r="42" fill="#fff" fill-opacity=".92" />
+    <path
+      d="M128 158c-46.3 0-79 24.8-88 60.8 25.3 22.4 54.8 35.2 88 35.2s62.7-12.8 88-35.2c-9-36-41.7-60.8-88-60.8Z"
+      fill="#fff"
+      fill-opacity=".92"
+    />
+  </g>
+</svg>
